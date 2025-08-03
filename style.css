@@ -1,0 +1,53 @@
+:root {
+	--salmon: #ef9d71;
+
+	--black: #000;
+	--white: #fff;
+	--cyan: #aedee0;
+	--dsalmon: #532521;
+	--dcyan: #243336;
+}
+
+*::selection {
+	background-color: #ef9d71;
+}
+@font-face {
+	font-family: machina;
+	src: url(./font/659dbdfd5a080be8d348316f_PPNeueMachina_\ Light.ttf);
+}
+body {
+	transition: all ease-out 0.5s;
+}
+.vdodiv {
+	clip-path: circle(var(--clip) at 50% 50%);
+}
+body[theme="white"] {
+	background-color: var(--white);
+}
+body[theme="white"] .section {
+	color: var(--black);
+}
+
+body[theme="black"] {
+	background-color: var(--black);
+}
+body[theme="black"] .section {
+	color: var(--white);
+}
+body[theme="white"] .section {
+	color: var(--black);
+}
+
+body[theme="salmon"] {
+	background-color: var(--salmon);
+}
+body[theme="salmon"] .section {
+	color: var(--dsalmon);
+}
+
+body[theme="cyan"] {
+	background-color: var(--cyan);
+}
+body[theme="cyan"] .section {
+	color: var(--dcyan);
+}
